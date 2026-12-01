@@ -1,0 +1,26 @@
+[
+  {
+    "latest_version": "1.1.0",
+    "min_supported_version": "1.1.0",
+    "mandatory": false,
+    "release_date": "2026-12-01",
+    "download_url": "https://github.com/soneykhmer20-pixel/toolmerge/releases/download/v1.1.0/VideoMergerPro-1.1.0.zip",
+    "sha256": "b5923d6500bf941480253fc7177644118e0f0f9d5e139f8f1767cc8eed5561ae",
+    "size_bytes": 203521785,
+    "changelog": [
+      "Updated app typography and button text alignment."
+    ]
+  },
+  {
+    "latest_version": "1.0.0",
+    "min_supported_version": "1.0.0",
+    "mandatory": false,
+    "release_date": "2026-12-01",
+    "download_url": "https://majestic-swan-eefca8.netlify.app/releases/VideoMergerPro-1.0.0.zip",
+    "sha256": "72c8a1fce15882064707bdc000013c60de9df4aab6b887b95a1a8235826dd789",
+    "size_bytes": 27652833,
+    "changelog": [
+      "Initial release"
+    ]
+  }
+]
