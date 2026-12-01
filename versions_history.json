@@ -1,5 +1,17 @@
 [
   {
+    "latest_version": "1.1.1",
+    "min_supported_version": "1.0.0",
+    "mandatory": false,
+    "release_date": "2026-12-01",
+    "download_url": "https://github.com/soneykhmer20-pixel/toolmerge/releases/download/v1.1.1/VideoMergerPro-1.1.1.zip",
+    "sha256": "fb17f5b4fd89f476640ca5438ef774930115c5a23fdaabd374fda3d814159611",
+    "size_bytes": 203522403,
+    "changelog": [
+      "Fixed export temporary files filling the Windows system drive."
+    ]
+  },
+  {
     "latest_version": "1.1.0",
     "min_supported_version": "1.0.0",
     "mandatory": false,
